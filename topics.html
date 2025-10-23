@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Temas — InstaSample</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-topics">
+  <a class="skip-link" href="#topics-main">Saltar</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">InstaSample</a>
+      <nav class="main-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="publications.html">Publicaciones</a></li>
+          <li><a class="active" href="topics.html">Temas</a></li>
+          <li><a href="news.html">Noticias</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topics-main" class="container" role="main">
+    <header class="page-header">
+      <h1>Temas</h1>
+      <p class="lead">Colecciones agrupadas por interés. Haga hover o enfoque para ver acciones.</p>
+    </header>
+
+    <section class="topics-grid grid grid-4" aria-label="Lista de temas">
+      <article class="topic-card" tabindex="0">
+        <img src="img/topic-1.jpg" alt="Tema: Accesibilidad" loading="lazy" width="300" height="200">
+        <h3>Accesibilidad</h3>
+        <p>Recursos y guías para mejorar la experiencia de todos los usuarios.</p>
+      </article>
+
+      <article class="topic-card" tabindex="0">
+        <img src="img/topic-2.jpg" alt="Tema: Diseño" loading="lazy" width="300" height="200">
+        <h3>Diseño</h3>
+        <p>Patrones, color y tipografías para proyectos institucionales.</p>
+      </article>
+
+      <article class="topic-card" tabindex="0">
+        <img src="img/topic-3.jpg" alt="Tema: Educación" loading="lazy" width="300" height="200">
+        <h3>Educación</h3>
+        <p>Materiales educativos y actividades para docentes y estudiantes.</p>
+      </article>
+
+      <article class="topic-card" tabindex="0">
+        <img src="img/topic-4.jpg" alt="Tema: Investigación" loading="lazy" width="300" height="200">
+        <h3>Investigación</h3>
+        <p>Informes, casos y análisis metodológicos.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year-topics"></span> InstaSample</small>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

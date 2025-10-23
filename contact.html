@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contacto — InstaSample</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-contact">
+  <a class="skip-link" href="#contact-main">Saltar</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">InstaSample</a>
+      <nav class="main-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="publications.html">Publicaciones</a></li>
+          <li><a href="topics.html">Temas</a></li>
+          <li><a href="news.html">Noticias</a></li>
+          <li><a class="active" href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contact-main" class="container" role="main">
+    <header class="page-header">
+      <h1>Contacto</h1>
+      <p class="lead">Escríbenos y responderemos en breve. (Formulario de ejemplo — no envía correo real).</p>
+    </header>
+
+    <form id="contact-form" class="contact-form" novalidate aria-label="Formulario de contacto">
+      <div class="form-row">
+        <label for="name">Nombre</label>
+        <input id="name" name="name" type="text" required minlength="2" aria-required="true">
+        <span class="error" id="error-name" aria-live="polite"></span>
+      </div>
+
+      <div class="form-row">
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" required aria-required="true">
+        <span class="error" id="error-email" aria-live="polite"></span>
+      </div>
+
+      <div class="form-row">
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="6" required aria-required="true" minlength="10"></textarea>
+        <span class="error" id="error-message" aria-live="polite"></span>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn primary">Enviar mensaje</button>
+        <button type="reset" class="btn ghost">Limpiar</button>
+      </div>
+
+      <div id="form-status" role="status" aria-live="polite"></div>
+    </form>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year-contact"></span> InstaSample</small>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

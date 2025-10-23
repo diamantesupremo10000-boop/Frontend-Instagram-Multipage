@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Insta-Like Template — Home</title>
+  <meta name="description" content="Plantilla frontend minimalista inspirada en la experiencia de redes sociales, optimizada y accesible." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-home">
+  <!-- Accessible skip link -->
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <!-- HEADER: fixed -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Ir a la página principal">
+        <!-- simple text logo to avoid external assets -->
+        <strong class="brand-logo">InstaSample</strong>
+      </a>
+
+      <form class="search" role="search" aria-label="Buscar en el sitio">
+        <label for="search-input" class="visually-hidden">Buscar</label>
+        <input id="search-input" class="search-input" type="search" placeholder="Buscar publicaciones, temas..." />
+      </form>
+
+      <nav class="main-nav" aria-label="Principal">
+        <button id="menu-toggle" aria-expanded="false" aria-controls="nav-list" class="menu-btn" aria-label="Abrir menú">
+          <!-- inline SVG burger -->
+          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+
+        <ul id="nav-list" class="nav-list" role="menubar">
+          <li role="none"><a role="menuitem" href="index.html" class="nav-link">Inicio</a></li>
+          <li role="none"><a role="menuitem" href="publications.html" class="nav-link">Publicaciones</a></li>
+          <li role="none"><a role="menuitem" href="topics.html" class="nav-link">Temas</a></li>
+          <li role="none"><a role="menuitem" href="news.html" class="nav-link">Noticias</a></li>
+          <li role="none"><a role="menuitem" href="about.html" class="nav-link">Acerca de</a></li>
+          <li role="none"><a role="menuitem" href="contact.html" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main id="main" class="site-main container" role="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" role="img" aria-label="Fondo suave decorativo" style="background-image:url('img/hero.jpg')"></div>
+      <div class="hero-content">
+        <h1 id="hero-title">Conecta con contenidos relevantes.</h1>
+        <p class="lead">Plantilla minimalista para publicar recursos, noticias y colecciones con diseño accesible y rápido.</p>
+        <p>
+          <a class="btn primary" href="publications.html">Explorar publicaciones</a>
+          <a class="btn ghost" href="topics.html">Ver temas</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Quick links (cards) -->
+    <section class="quick-links" aria-label="Enlaces rápidos">
+      <div class="grid grid-3">
+        <article class="card" tabindex="0" aria-labelledby="q1-title">
+          <h3 id="q1-title">Publicaciones</h3>
+          <p>Explora una galería filtrable de materiales y descargas simuladas.</p>
+          <a class="card-link" href="publications.html">Ver galería →</a>
+        </article>
+
+        <article class="card" tabindex="0" aria-labelledby="q2-title">
+          <h3 id="q2-title">Temas</h3>
+          <p>Colecciones temáticas con descripciones claras y acceso rápido.</p>
+          <a class="card-link" href="topics.html">Explorar temas →</a>
+        </article>
+
+        <article class="card" tabindex="0" aria-labelledby="q3-title">
+          <h3 id="q3-title">Noticias</h3>
+          <p>Lista cronológica de artículos y noticias institucionales de ejemplo.</p>
+          <a class="card-link" href="news.html">Últimas noticias →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Informational block with carousel -->
+    <section class="info-block" aria-labelledby="info-title">
+      <h2 id="info-title">Recursos destacados</h2>
+      <div class="carousel" id="carousel" aria-roledescription="carousel">
+        <button class="carousel-btn prev" aria-label="Anterior">‹</button>
+        <div class="carousel-track" id="carousel-track">
+          <!-- slides -->
+          <article class="slide" tabindex="0" aria-label="Recurso 1">
+            <img src="img/publication-1.jpg" alt="Portada recurso 1" loading="lazy" width="600" height="360">
+            <h3>Informe breve: Buenas prácticas</h3>
+            <p>Resumen corto del recurso con enlaces y acciones.</p>
+          </article>
+
+          <article class="slide" tabindex="0" aria-label="Recurso 2">
+            <img src="img/topic-1.jpg" alt="Portada recurso 2" loading="lazy" width="600" height="360">
+            <h3>Guía temática: Accesibilidad</h3>
+            <p>Cómo estructurar contenido accesible y legible.</p>
+          </article>
+
+          <article class="slide" tabindex="0" aria-label="Recurso 3">
+            <img src="img/topic-2.jpg" alt="Portada recurso 3" loading="lazy" width="600" height="360">
+            <h3>Plantilla visual: Identidad</h3>
+            <p>Recursos de estilo y paleta de colores para proyectos.</p>
+          </article>
+        </div>
+        <button class="carousel-btn next" aria-label="Siguiente">›</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <nav class="footer-links" aria-label="Enlaces del pie">
+        <a href="about.html">Acerca de</a>
+        <a href="contact.html">Contacto</a>
+        <a href="news.html">Noticias</a>
+      </nav>
+      <div class="legal">
+        <label for="lang-select" class="visually-hidden">Seleccionar idioma</label>
+        <select id="lang-select" aria-label="Seleccionar idioma">
+          <option value="es" selected>Español</option>
+          <option value="en">English</option>
+        </select>
+        <small>© <span id="year"></span> InstaSample — All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
